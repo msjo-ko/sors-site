@@ -16,7 +16,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 </head>
 <body><main>
 <h1>HealthyCat Privacy Policy</h1>
-<p class="sub">HealthyCat (건강한고양이) app · Healthy Cat (건강한고양이), developer name Sors<br>Effective: December 23, 2026 · <a href="healthycat-terms-en.html">Terms of Use</a> · <a href="healthycat-privacy.html">한국어</a></p>
+<p class="sub">HealthyCat (건강한고양이) app · Healthy Cat (건강한고양이), developer name Sors<br>Effective: December 25, 2026 · <a href="healthycat-terms-en.html">Terms of Use</a> · <a href="healthycat-privacy.html">한국어</a></p>
 
 <p>Healthy Cat ("the developer") makes and distributes HealthyCat ("the app"), a cat care log. So that families can share their logs, the app stores them on Google's cloud service (Firebase). This policy explains what the app collects and how it is handled. If this page and the Korean page differ, the Korean page applies.</p>
 
@@ -30,7 +30,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 <tr><td>Cat photo (the photo you pick, shrunk to icon size)</td><td>When you pick a photo as a cat icon (optional)</td><td>Showing the cat icon, family sharing</td></tr>
 <tr><td>Notification token (an address for sending notifications to this device)</td><td>When you share logs with family and notifications are on (you can turn them off in Settings)</td><td>Sending you entries your family logs. Deleted when you turn notifications off</td></tr>
 <tr><td>AI feature details (each caregiver's consent, each family's remaining uses and number of passes, the last summary made that month)</td><td>When you agree to or use the AI features (optional)</td><td>Keeping track of free uses and passes, letting family view the summary again</td></tr>
-<tr><td>Purchase details (order number, a converted form of the purchase token)</td><td>When you buy or restore "Expansion"</td><td>Checking the purchase, recording which family it applies to</td></tr>
+<tr><td>Purchase details (order number, a converted form of the purchase token, the IDs of the user and family the Expansion was applied to)</td><td>When you buy or restore "Expansion"</td><td>Checking the purchase, recording which family it applies to</td></tr>
 </table>
 <p>Only the one photo you pick is stored, shrunk to icon size. The original is not stored. The app does not collect your location, contacts, or information about your own health. You can use the app without signing up with Google.</p>
 
@@ -39,8 +39,9 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 
 <h2>3. How long we keep it</h2>
 <ul>
-<li>Your information is kept until you delete your account, and is deleted without delay when you do.</li>
+<li>Your information is kept until you delete your account, and is deleted without delay when you do. The exception is the "Expansion" purchase record, which is kept as described in section 6.</li>
 <li>You can delete your account yourself in the app under Settings → Account → Delete account and logs. If you are the only member of a family, all of its logs are deleted too. If the family has other members, only your account and name are deleted, and the remaining members keep using the family's logs.</li>
+<li>If the last member leaves a family under Settings → Leave this family, all of that family's logs are deleted from the server too. If other members remain, the logs are not deleted.</li>
 <li>If you cannot use the app, you can ask for deletion by emailing the address below. After confirming it is you, we handle it within 5 business days.</li>
 <li>Inquiry emails are deleted within one year after we reply.</li>
 </ul>
@@ -51,7 +52,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 <tr><td>Google LLC (Firebase Authentication)</td><td>User authentication, Google sign-in</td><td>Google data centers in the United States and elsewhere</td></tr>
 <tr><td>Google LLC (Cloud Firestore)</td><td>Storing names, logs and cat photos</td><td>Republic of Korea (Seoul)</td></tr>
 <tr><td>Google LLC (Firebase Cloud Functions)</td><td>Sending notifications, checking Expansion purchases, passing on AI feature requests</td><td>Republic of Korea (Seoul)</td></tr>
-<tr><td>Anthropic, PBC (Claude API)</td><td>AI features: grouping things that repeat in notes, reading the text in a food label photo, reading the values in a lab report</td><td>United States (deleted within 30 days of receipt)</td></tr>
+<tr><td>Anthropic, PBC (Claude API)</td><td>AI features: grouping things that repeat in notes, reading the text in a food label photo, reading the values in a lab report</td><td>United States (deleted within 30 days of receipt; content flagged for a usage policy violation may be kept for up to 2 years)</td></tr>
 <tr><td>Google LLC (Firebase Cloud Messaging)</td><td>Delivering notifications</td><td>Google data centers in the United States and elsewhere (not kept after delivery)</td></tr>
 <tr><td>Google LLC (Firebase App Check, Play Integrity)</td><td>Checking that requests come from the genuine app</td><td>Google data centers in the United States and elsewhere</td></tr>
 </table>
@@ -65,7 +66,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 <li>Lab result reading: the photo of the lab report you choose (the cropped part) or the text taken from its PDF. For PDFs, lines that look like a name, address or phone number are removed on your device before sending; lines you put back yourself may be sent. The photo and the extracted text are not stored on the developer's server. The test names, values, units, reference ranges, test date and clinic name that you check and save are stored in your family's records like your other records.</li>
 <li>The names, email addresses and account IDs registered in the app are not sent.</li>
 </ul>
-<p>Anthropic deletes what it receives and the results within 30 days of receipt (it may keep them longer if they are flagged for a usage policy violation) and does not use them for AI training. If you do not agree, the rest of the app works the same, and a summary with only counts and the table can be made without agreeing. See the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a> for how Anthropic handles data.</p>
+<p>Anthropic deletes what it receives and the results within 30 days of receipt and does not use them for AI training. Content flagged by Anthropic's automated systems as violating its Usage Policy may be kept for up to 2 years (and the related classification scores for up to 7 years), and content may be kept longer where the law requires it. If you do not agree, the rest of the app works the same, and a summary with only counts and the table can be made without agreeing. See the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a> for how Anthropic handles data.</p>
 
 <h2>5. Ads</h2>
 <p>The app shows a banner ad at the bottom of the screen. Ads are provided by Google AdMob, and Google collects and processes the information below. The developer does not receive or keep it.</p>
@@ -87,7 +88,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 </ul>
 
 <h2>6. Payments</h2>
-<p>Paid items are bought through Google Play's billing system. Card numbers and other payment details are not passed to the developer. When you buy "Expansion", the app sends the purchase token to the developer's server, and the server asks Google whether the purchase is valid before applying it. So that the same purchase is not used again for another family, the server records a one-way converted form of the purchase token, the order number, and the family it was applied to. This record is kept for as long as a family has the Expansion applied.</p>
+<p>Paid items are bought through Google Play's billing system. Card numbers and other payment details are not passed to the developer. When you buy "Expansion", the app sends the purchase token to the developer's server, and the server asks Google whether the purchase is valid before applying it. So that the same purchase is not used again for another family, the server records a one-way converted form of the purchase token, the order number, the IDs of the user and family it was applied to, and whether it was moved to another family. An Expansion can be moved to a new family only once, and refunds have to be checked, so this record is kept even after the family or account is deleted, until the app is discontinued. It does not contain names, email addresses, or cat logs.</p>
 
 <h2>7. Backup files</h2>
 <p>A file made with the app's backup feature goes straight to the app you choose (email, cloud storage and so on) and is not sent to the developer. A backup file contains what you entered and your cat photos, so please keep it somewhere safe.</p>

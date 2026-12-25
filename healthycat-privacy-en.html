@@ -41,6 +41,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 <ul>
 <li>Your information is kept until you delete your account, and is deleted without delay when you do.</li>
 <li>You can delete your account yourself in the app under Settings → Account → Delete account and logs. If you are the only member of a family, all of its logs are deleted too. If the family has other members, only your account and name are deleted, and the remaining members keep using the family's logs.</li>
+<li>If the last member leaves a family under Settings → Leave this family, all of that family's logs are deleted from the server too. If other members remain, the logs are not deleted.</li>
 <li>If you cannot use the app, you can ask for deletion at the email below. After confirming it is you, we handle it within 5 business days.</li>
 <li>Inquiry emails are deleted within one year after we reply.</li>
 </ul>
@@ -51,7 +52,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 <tr><td>Google LLC (Firebase Authentication)</td><td>User authentication, Google sign-in</td><td>Google data centers in the United States and elsewhere</td></tr>
 <tr><td>Google LLC (Cloud Firestore)</td><td>Storing names, logs and cat photos</td><td>Republic of Korea (Seoul)</td></tr>
 <tr><td>Google LLC (Firebase Cloud Functions)</td><td>Sending notifications, checking Expansion purchases, passing on AI feature requests</td><td>Republic of Korea (Seoul)</td></tr>
-<tr><td>Anthropic, PBC (Claude API)</td><td>AI features: grouping things that repeat in notes, reading the text in a food label photo, reading the values in a lab report</td><td>United States (deleted within 30 days of receipt)</td></tr>
+<tr><td>Anthropic, PBC (Claude API)</td><td>AI features: grouping things that repeat in notes, reading the text in a food label photo, reading the values in a lab report</td><td>United States (deleted within 30 days of receipt; content flagged for a usage policy violation may be kept for up to 2 years)</td></tr>
 <tr><td>Google LLC (Firebase Cloud Messaging)</td><td>Delivering notifications</td><td>Google data centers in the United States and elsewhere (not kept after delivery)</td></tr>
 <tr><td>Google LLC (Firebase App Check, Play Integrity)</td><td>Checking that requests come from the genuine app</td><td>Google data centers in the United States and elsewhere</td></tr>
 </table>
@@ -65,7 +66,7 @@ a{color:var(--acc)}small{color:var(--ink2)}li{margin:4px 0}
 <li>Lab result reading: the photo of the lab report you choose (the cropped part) or the text taken from its PDF. For PDFs, lines that look like a name, address or phone number are removed on your device before sending; lines you put back yourself may be sent. The photo and the extracted text are not stored on the server of the developer. The test names, values, units, reference ranges, test date and clinic name that you check and save are stored in your family's records like your other records.</li>
 <li>The names, email addresses and account IDs registered in the app are not sent.</li>
 </ul>
-<p>Anthropic deletes what it receives and the results within 30 days of receipt (it may keep them longer if they are flagged for a usage policy violation) and does not use them for AI training. If you do not agree, the rest of the app works the same, and a summary with only counts and the table can be made without agreeing. See the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a> for how Anthropic handles data.</p>
+<p>Anthropic deletes what it receives and the results within 30 days of receipt and does not use them for AI training. Content flagged by Anthropic's automated systems as violating its Usage Policy may be kept for up to 2 years (and the related classification scores for up to 7 years), and content may be kept longer where the law requires it. If you do not agree, the rest of the app works the same, and a summary with only counts and the table can be made without agreeing. See the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a> for how Anthropic handles data.</p>
 
 <h2>5. Ads</h2>
 <p>The app shows a banner ad at the bottom of the screen. Ads are provided by Google AdMob, and Google collects and processes the information below. The developer does not receive or keep it.</p>
